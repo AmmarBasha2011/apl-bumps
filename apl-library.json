@@ -1,0 +1,20 @@
+{
+  "name": "bumps",
+  "package": "bumps",
+  "version": "1.0.0",
+  "title": "مكتبة bumps للغة APL",
+  "description": "مكتبة bumps للغة APL. كلمات عربية للغة APL تلف حزمة bumps.",
+  "entry": "bumps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bumps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bumps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bumps"
+}
